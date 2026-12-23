@@ -1,0 +1,7 @@
+event_id,occurred_at,recorded_at,event_type,domain,description,outcome,project,activity,duration_minutes,rating,source_note_link
+evt_1001,2026-12-20 08:00,2026-12-20 20:00,task,learning,Read about lakehouses,completed,Medallion 101,reading,30,4,
+evt_1002,2026-12-20 14:30,2026-12-20 20:10,task,work,Completed proposal draft,completed,Proposal,writing,45,5,
+evt_1003,2026-12-21 07:15,2026-12-21 19:00,reflection,health,Morning walk felt refreshing,completed,none,exercise,25,4,
+evt_1004,2026-12-21 11:00,2026-12-21 19:05,meeting,work,Reviewed next steps,progressed,Proposal,planning,40,3,
+evt_1005,2026-12-22 09:00,2026-12-22 21:00,idea,learning,Sketch journal dashboard,progressed,Medallion 101,planning,20,4,
+evt_1006,2026-12-22 15:30,2026-12-22 21:05,task,home,Organized desk,completed,none,organizing,15,5,
