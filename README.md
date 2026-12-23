@@ -42,5 +42,3 @@ Gold `fact_journal_event` has **one row per journal event** (grain). It contains
 - Databricks medallion architecture: https://learn.microsoft.com/en-us/azure/databricks/lakehouse/medallion
 - Fabric notebook lakehouse loading: https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-notebook-load-data
 - Databricks saveAsTable: https://learn.microsoft.com/en-us/azure/databricks/pyspark/reference/classes/dataframewriter/saveastable
-
-Visual in this file was generated with Microsoft Copilot (carousel illustrations in companion deck).
